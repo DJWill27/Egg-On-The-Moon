@@ -35,7 +35,7 @@ Egg On The Moon/
 ├── sfx/
 └── fonts/
 ```
-To get the .exe file, download it from this itch.io page.   
+To get the .exe file, download it from this itch.io page >>> https://djwill27.itch.io/egg-on-the-moon
 
 ## License
 
