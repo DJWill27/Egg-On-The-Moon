@@ -21,13 +21,14 @@
 2. Install **Python 3**.
 3. Install **Pygame**:
    `pip install pygame` in a **terminal**.
-4. Run the **.py** file.
+4. Extract the **.zip** file.
+5. Run the **.py** file.
 
-## Project Structure
+## Project Structure 
 
 ```text
 Egg On The Moon/
-├── eotm.py <<< Right click and select edit with <your text editor> (this could be Notepad++, notepad, VS code, etc.)
+├── eotm.py <<< To edit Python code, right click and select edit with <insert your text editor>. (This could be Notepad++, Notepad, VS code, etc.)
 ├── images/
 ├── sounds/
 └── fonts/
