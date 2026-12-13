@@ -6,7 +6,7 @@
 ## Lore
 You are an eggstronaut named **Eggbo**, and you crashed your spaceship into the **Moon**, and then **alieggs** started to attack you. You have to use your **eggshell-sword** to fight them. **Good luck**.
 
-## Features:
+## Features
 - **_Awesome_** Combat
 - **Evil** Enemies
 - **_Sick_** Upgrades
@@ -14,12 +14,12 @@ You are an eggstronaut named **Eggbo**, and you crashed your spaceship into the 
 - **_Fantastic_** hats
 - Custom art
 
-## Built With:
+## Built With
 - Python
 - Pygame
 - Notepad++
 
-## Running the Game:
+## Running the Game
 1. Download or clone this repository.
 2. Install **Python 3**.
 3. Install **Pygame**:
@@ -27,8 +27,7 @@ You are an eggstronaut named **Eggbo**, and you crashed your spaceship into the 
 4. Extract the **.zip** file.
 5. Run the **.py** file.
 
-## Project Structure 
-
+## Project Structure
 ```text
 Egg On The Moon/
 ├── eotm.py <<< To edit Python code, right click and select edit with <insert your text editor>. (This could be Notepad++, Notepad, VS code, etc.)
@@ -36,6 +35,7 @@ Egg On The Moon/
 ├── sfx/
 └── fonts/
 ```
+To get the .exe file, download it from this itch.io page.   
 
 ## License
 
