@@ -33,7 +33,7 @@ You are an eggstronaut named **Eggbo**, and you crashed your spaceship into the 
 Egg On The Moon/
 ├── eotm.py <<< To edit Python code, right click and select edit with <insert your text editor>. (This could be Notepad++, Notepad, VS code, etc.)
 ├── images/
-├── sounds/
+├── sfx/
 └── fonts/
 ```
 
