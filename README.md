@@ -4,7 +4,7 @@
 **Egg On The Moon** is an MS-paint-pixel-styled action game built with the popular **Python** library **Pygame**. **Fight** enemies, get upgrades, and try to become **OP**!!
 
 ## Lore
-You are an eggstronaut named **Eggbo**, you crashed your spaceship into the **Moon**, and then **alieggs** started to attack you. You have to use your **eggshell-sword** to fight them. **Good luck**.
+You are an eggstronaut named **Eggbo**, and you crashed your spaceship into the **Moon**, and then **alieggs** started to attack you. You have to use your **eggshell-sword** to fight them. **Good luck**.
 
 ## Features:
 - **_Awesome_** Combat
